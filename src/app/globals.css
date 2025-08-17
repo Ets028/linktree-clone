@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary: #001BB7;
+    --secondary: #0046FF;
+    --accent: #FF8040;
+    --neutral: #E9E9E9;
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: #001BB7;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+  }
+
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .solid-bg {
+    background: #E9E9E9;
+  }
+  
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/95 border border-gray-200 dark:bg-gray-900/95 dark:border-gray-800;
+  }
+}
